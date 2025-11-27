@@ -1,0 +1,15 @@
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.csproj.AssemblyReference.cache
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.AssemblyInfoInputs.cache
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.AssemblyInfo.cs
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.csproj.CoreCompileInputs.cache
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\bin\Debug\net8.0\Healthcare.Application.deps.json
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\bin\Debug\net8.0\Healthcare.Application.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\bin\Debug\net8.0\Healthcare.Application.pdb
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\bin\Debug\net8.0\Healthcare.Domain.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\bin\Debug\net8.0\Healthcare.Domain.pdb
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthca.EA43349D.Up2Date
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\refint\Healthcare.Application.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.pdb
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Application\obj\Debug\net8.0\ref\Healthcare.Application.dll

@@ -1,0 +1,15 @@
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\bin\Debug\net8.0\Healthcare.Infrastructure.deps.json
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\bin\Debug\net8.0\Healthcare.Infrastructure.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\bin\Debug\net8.0\Healthcare.Infrastructure.pdb
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\bin\Debug\net8.0\Healthcare.Domain.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\bin\Debug\net8.0\Healthcare.Domain.pdb
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.AssemblyInfo.cs
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthca.5260CDE5.Up2Date
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\refint\Healthcare.Infrastructure.dll
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\Healthcare.Infrastructure.pdb
+C:\Users\usman.ali\Desktop\HealthcareQoder\Healthcare.Infrastructure\obj\Debug\net8.0\ref\Healthcare.Infrastructure.dll
